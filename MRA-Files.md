@@ -120,17 +120,17 @@
 * Wonder Boy.mra
 
 ### Jotego
-1942.mra
-1943 Kai Midway Kaisen.mra
-1943 The Battle of Midway Mark II.mra
-1943 The Battle of Midway.mra
-Bionic Commando.mra
-Black Tiger.mra
-Commando.mra
-Double Dragon (World set 2).mra
-F-1 Dream.mra
-Ghosts'n Goblins.mra
-Gun.Smoke.mra
-Popeye.mra
-Tiger Road.mra
-Vulgus.mra
+* 1942.mra
+* 1943 Kai Midway Kaisen.mra
+* 1943 The Battle of Midway Mark II.mra
+* 1943 The Battle of Midway.mra
+* Bionic Commando.mra
+* Black Tiger.mra
+* Commando.mra
+* Double Dragon (World set 2).mra
+* F-1 Dream.mra
+* Ghosts'n Goblins.mra
+* Gun.Smoke.mra
+* Popeye.mra
+* Tiger Road.mra
+* Vulgus.mra
