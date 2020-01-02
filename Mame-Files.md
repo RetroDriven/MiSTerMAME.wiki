@@ -67,7 +67,6 @@
 * jin.zip
 * joust.zip
 * ladybug.zip
-* List.txt
 * lizwiz.zip
 * llander.zip
 * mappy.zip
