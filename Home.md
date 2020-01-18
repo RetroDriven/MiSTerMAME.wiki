@@ -1,4 +1,5 @@
 ### Arcade Cores
+* [1942](https://github.com/jotego/jtbin/tree/master/mister/1942)
 * [BlackWidow](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/BlackWidow)
 * [DonkeyKongJunior](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/DonkeyKongJunior)
 * [Rygar](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/Rygar)
