@@ -1,8 +1,6 @@
 ### Arcade Cores
 * [Black Widow](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/BlackWidow)
-* [Crater Raider](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/CraterRaider)
 * [Donkey Kong Junior](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/DonkeyKongJunior)
-* [MCR2](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/MCR2)
 * [Rygar](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/Rygar)
 * [Sega System 1](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/SEGASYS1)
 * [Space Invaders](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/SpaceInvaders)
