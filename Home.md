@@ -6,6 +6,4 @@
 * [Space Invaders](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/SpaceInvaders)
 * [Spy Hunter](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/SpyHunter)
 * [Super Cobra](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/SuperCobra)
-* [Tapper](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/Tapper)
 * [TazzMania](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/TazzMania)
-* [Timber](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/Timber)
