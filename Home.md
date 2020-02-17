@@ -1,5 +1,4 @@
 ### Arcade Cores
-* [Black Widow](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/BlackWidow)
 * [Donkey Kong Junior](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/DonkeyKongJunior)
 * [Rygar](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/Rygar)
 * [Sega System 1](https://github.com/RetroDriven/MiSTerMAME/tree/master/Unofficial_Cores/SEGASYS1)
