@@ -3,6 +3,7 @@
 * [1943](https://github.com/jotego/jtbin/tree/master/mister/1943)
 * [Bionic Commando](https://github.com/jotego/jtbin/tree/master/mister/biocom)
 * [Black Tiger](https://github.com/jotego/jtbin/tree/master/mister/btiger)
+* [Bubble Bobble](https://github.com/jotego/jtbin/tree/master/mister/bubl)
 * [Commando](https://github.com/jotego/jtbin/tree/master/mister/commando)
 * [Double Dragon](https://github.com/jotego/jtbin/tree/master/mister/dd)
 * [Double Dragon 2](https://github.com/jotego/jtbin/tree/master/mister/dd2)
