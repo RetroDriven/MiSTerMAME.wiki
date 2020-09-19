@@ -11,6 +11,8 @@
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
 * [Popeye](https://github.com/jotego/jtbin/tree/master/mister/popeye)
+* [Side Arms]
+(https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
