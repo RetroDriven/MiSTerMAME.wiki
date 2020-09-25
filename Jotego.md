@@ -10,6 +10,7 @@
 * [F1 Dream](https://github.com/jotego/jtbin/tree/master/mister/f1dream)
 * [Ghosts'n Goblins](https://github.com/jotego/jtbin/tree/master/mister/gng)
 * [GunSmoke](https://github.com/jotego/jtbin/tree/master/mister/gunsmoke)
+* [Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
 * [Popeye](https://github.com/jotego/jtbin/tree/master/mister/popeye)
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
