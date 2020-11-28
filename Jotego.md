@@ -14,7 +14,7 @@
 * [Pirate Ship Higemaru](https://github.com/jotego/jtbin/tree/master/mister/hige)
 * [Popeye](https://github.com/jotego/jtbin/tree/master/mister/popeye)
 * [Side Arms](https://github.com/jotego/jtbin/tree/master/mister/sarms)
-* [Street Fighter] (https://github.com/jotego/jtbin/tree/master/mister/sf)
+* [Street Fighter](https://github.com/jotego/jtbin/tree/master/mister/sf)
 * [Tiger Road](https://github.com/jotego/jtbin/tree/master/mister/tora)
 * [Trojan](https://github.com/jotego/jtbin/tree/master/mister/trojan)
 * [Section Z/Legendary Wings](https://github.com/jotego/jtbin/tree/master/mister/sectionz)
