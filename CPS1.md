@@ -1,2 +1,2 @@
 ### Arcade Cores
-* [CPS1](https://github.com/jotego/jtbin/tree/master/mister/cps1)
+* [CPS15](https://github.com/jotego/jtbin/tree/master/mister/cps15)
